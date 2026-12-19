@@ -28,6 +28,12 @@ News
 
 <h2 id="publications"> Publications</h2>
 
+- [Privacy-Preserving Retrieval-Augmented Generation with Plausible Deniability](https://openreview.net/forum?id=fHPuHnOJfR#discussion)
+
+  <b>Wenxuan Bao</b>, Shan Jin, Vincent Bindschaedler and Yiwei Cai
+
+  *NeurIPS*, 2026.
+
 - [Deep Learning with Plausible Deniability](https://openreview.net/forum?id=tVpneDH5ov)
 
   <b>Wenxuan Bao</b>, Shan Jin, Hadi Abdullah, Anderson C. A. Nascimento, Vincent Bindschaedler and Yiwei Cai
