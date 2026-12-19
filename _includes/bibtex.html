@@ -1,0 +1,16 @@
+{% assign ref = include.paper %}
+<div class="citation">
+<pre><code>@{% if ref.eprint %}misc{% else %}inproceedings{% endif %}&#123;{{ ref.key }},
+  title = {&#123;{{ ref.title | escape }}&#125;},
+  author = { {{- ref.authors | join: ' and ' | escape -}} },
+{% if ref.booktitle %}  booktitle = { {{- ref.booktitle | escape -}} },
+{% endif %}{% if ref.volume %}  volume = { {{- ref.volume -}} },
+{% endif %}{% if ref.pages %}  pages = { {{- ref.pages -}} },
+{% endif %}  year = { {{- ref.year -}} },
+{% if ref.doi %}  doi = { {{- ref.doi -}} },
+{% endif %}{% if ref.eprint %}  eprint = { {{- ref.eprint -}} },
+  archivePrefix = {arXiv},
+{% endif %}  url = { {{- ref.url | escape -}} }
+}</code></pre>
+<button type="button" class="copy-bibtex" hidden aria-live="polite">Copy BibTeX</button>
+</div>

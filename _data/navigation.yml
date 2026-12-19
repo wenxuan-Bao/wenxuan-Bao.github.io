@@ -2,6 +2,8 @@
 main:
   - title: "Publications"
     url: /#publications
+  - title: "PD-RAG"
+    url: /pdrag/
   - title: "PD-SGD"
     url: /pdsgd/
   # - title: "Talks"

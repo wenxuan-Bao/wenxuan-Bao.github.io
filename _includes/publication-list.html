@@ -1,0 +1,19 @@
+<ul class="publication-list">
+{% for paper in site.data.papers %}
+  <li id="{{ paper.id }}">
+    <a class="publication-title" href="{{ paper.url }}">{{ paper.title | escape }}</a>
+    <div>{% for author in paper.authors %}{% unless forloop.first %}{% if forloop.last %} and {% else %}, {% endif %}{% endunless %}{% if author == site.author.name %}<b>{{ author }}</b>{% else %}{{ author | escape }}{% endif %}{% endfor %}</div>
+    <div><em>{{ paper.venue | escape }}</em>, {{ paper.year }}.</div>
+    <div class="publication-resources">
+      {% for link in paper.links %}
+      <a href="{{ link[1] | escape }}">{{ link[0] }}</a>
+      {% endfor %}
+      <details>
+        <summary>BibTeX</summary>
+        {% include bibtex.html paper=paper %}
+      </details>
+    </div>
+  </li>
+{% endfor %}
+</ul>
+<script defer src="/assets/js/bibtex.js"></script>

@@ -1,0 +1,118 @@
+# Listed newest first. The homepage and project pages share these citation fields.
+- id: pdrag
+  key: bao2026privacy
+  title: Privacy-Preserving Retrieval-Augmented Generation with Plausible Deniability
+  authors: [Wenxuan Bao, Shan Jin, Vincent Bindschaedler, Yiwei Cai]
+  venue: NeurIPS
+  year: 2026
+  booktitle: The Fortieth Annual Conference on Neural Information Processing Systems
+  url: https://openreview.net/forum?id=fHPuHnOJfR
+  links:
+    Project: /pdrag/
+    Slides: /pdrag/static/pdfs/presentation.pdf
+    NeurIPS: https://neurips.cc/virtual/2026/poster/150803
+    Discussion: https://openreview.net/forum?id=fHPuHnOJfR#discussion
+
+- id: pdsgd
+  key: bao2025deep
+  title: Deep Learning with Plausible Deniability
+  authors: [Wenxuan Bao, Shan Jin, Hadi Abdullah, Anderson C. A. Nascimento, Vincent Bindschaedler, Yiwei Cai]
+  venue: NeurIPS
+  year: 2025
+  booktitle: Advances in Neural Information Processing Systems
+  volume: 38
+  doi: 10.52202/085713-5428
+  url: https://openreview.net/forum?id=tVpneDH5ov
+  links:
+    Project: /pdsgd/
+    PDF: https://proceedings.neurips.cc/paper_files/paper/2025/file/ee1a1ecc92f35702b5c29dad3dc909ea-Paper-Conference.pdf
+    Proceedings: https://proceedings.neurips.cc/paper_files/paper/2025/hash/ee1a1ecc92f35702b5c29dad3dc909ea-Abstract-Conference.html
+    Slides: /pdsgd/static/pdfs/presentation.pdf
+
+- id: mute
+  key: zhu2025enabling
+  title: Enabling Plausible Deniability in Flash-based Storage through Data Permutation
+  authors: [Weidong Zhu, Wenxuan Bao, Vincent Bindschaedler, Sara Rampazzi, Kevin R. B. Butler]
+  venue: ACSAC
+  year: 2025
+  booktitle: 2025 IEEE Annual Computer Security Applications Conference (ACSAC)
+  pages: 1111--1127
+  doi: 10.1109/ACSAC67867.2025.00089
+  url: https://ieeexplore.ieee.org/document/11391835
+  links:
+    PDF: https://weidong-zhu.github.io/files/mute_acsac25.pdf
+    Code: https://github.com/weidong-zhu/MUTE-ACSAC
+    Slides: https://www.acsac.org/2025/files/web/acsac2025-301-zhu.pdf
+
+- id: diffusion
+  key: bauer2025provably
+  title: Provably Secure Covert Messaging Using Image-based Diffusion Processes
+  authors: [Luke A. Bauer, Wenxuan Bao, Vincent Bindschaedler]
+  venue: SaTML
+  year: 2025
+  booktitle: 2025 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)
+  pages: 941--955
+  doi: 10.1109/SaTML64287.2025.00057
+  url: https://doi.org/10.1109/SaTML64287.2025.00057
+  links:
+    PDF: https://arxiv.org/pdf/2503.10063
+    arXiv: https://arxiv.org/abs/2503.10063
+
+- id: xvector
+  key: bauer2025inference
+  title: Inference Attacks for X-Vector Speaker Anonymization
+  authors: [Luke A. Bauer, Wenxuan Bao, Malvika Jadhav, Vincent Bindschaedler]
+  venue: IEEE S&P Workshops
+  year: 2025
+  booktitle: 2025 IEEE Security and Privacy Workshops (SPW)
+  pages: 152--159
+  doi: 10.1109/SPW67851.2025.00020
+  url: https://doi.org/10.1109/SPW67851.2025.00020
+  links:
+    PDF: https://arxiv.org/pdf/2505.08978
+    arXiv: https://arxiv.org/abs/2505.08978
+
+- id: dpml
+  key: bao2024reliable
+  title: 'R+R: Towards Reliable and Generalizable Differentially Private Machine Learning'
+  authors: [Wenxuan Bao, Vincent Bindschaedler]
+  venue: ACSAC
+  year: 2024
+  booktitle: 2024 Annual Computer Security Applications Conference (ACSAC)
+  pages: 666--682
+  doi: 10.1109/ACSAC63791.2024.00062
+  url: https://ieeexplore.ieee.org/document/10917512
+  links:
+    PDF: https://vbinds.ch/publications/bao2024rr/paper.pdf
+    Code: https://github.com/wenxuan-Bao/Reliable-and-Generalizable-DPML
+    Slides: https://www.acsac.org/2024/files/web/slides/bao-114-diff-private-ml.pdf
+    Extended version: https://arxiv.org/abs/2508.15141
+
+- id: dpmix
+  key: bao2023dpmix
+  title: 'DP-Mix: Mixup-based Data Augmentation for Differentially Private Learning'
+  authors: [Wenxuan Bao, Francesco Pittaluga, Vijay Kumar B G, Vincent Bindschaedler]
+  venue: NeurIPS
+  year: 2023
+  booktitle: Advances in Neural Information Processing Systems
+  volume: 36
+  pages: 12154--12170
+  doi: 10.52202/075280-0533
+  url: https://proceedings.neurips.cc/paper_files/paper/2023/hash/28484cee66f27fa070796b631cc5242d-Abstract.html
+  links:
+    PDF: https://proceedings.neurips.cc/paper_files/paper/2023/file/28484cee66f27fa070796b631cc5242d-Paper-Conference.pdf
+    Project: https://dp-mix.github.io/
+    Code: https://github.com/wenxuan-Bao/DP-Mix
+    Poster: https://dp-mix.github.io/static/pdfs/poster.pdf
+    Slides: https://dp-mix.github.io/static/pdfs/slides.pdf
+
+- id: architecture
+  key: bao2022importance
+  title: On the Importance of Architecture and Feature Selection in Differentially Private Machine Learning
+  authors: [Wenxuan Bao, Luke A. Bauer, Vincent Bindschaedler]
+  venue: arXiv
+  year: 2022
+  eprint: '2205.06720'
+  url: https://arxiv.org/abs/2205.06720
+  links:
+    PDF: https://arxiv.org/pdf/2205.06720

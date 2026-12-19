@@ -1,0 +1,58 @@
+.publication-title.title {
+  font-size: clamp(1.75rem, 4.5vw, 3rem);
+  text-wrap: balance;
+}
+
+.institutions, .publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 1em;
+}
+
+.conference { margin: 1em 0 .75em; }
+.publication-links { gap: .5em; }
+
+.method {
+  padding: 0 1.5rem 2.5rem;
+  text-align: center;
+}
+
+.method figure + figure { margin-top: 2.25rem; }
+
+.method figcaption {
+  max-width: 47rem;
+  margin: .65em auto 0;
+  font-size: .95rem;
+  text-align: left;
+}
+
+#slides iframe {
+  display: block;
+  height: clamp(20rem, 64vw, 42rem);
+  margin-bottom: .75rem;
+  border: 0;
+}
+
+#BibTeX pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.copy-bibtex {
+  background: white;
+  color: #363636;
+  padding: .5em 1em;
+  border-radius: 2em;
+  border: 1px solid #aaa;
+  font: inherit;
+  cursor: pointer;
+}
+
+.copy-bibtex:hover { background: #f4f4f4; }
+
+@media (max-width: 600px) {
+  .method { padding-inline: .9rem; }
+  .method figcaption { font-size: .9rem; }
+  .publication-links .button { font-size: .88rem; }
+}

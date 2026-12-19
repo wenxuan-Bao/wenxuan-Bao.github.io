@@ -1,0 +1,110 @@
+---
+layout: none
+title: PD-RAG
+---
+{% assign paper = site.data.papers | where: "id", "pdrag" | first %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PD-RAG | {{ paper.title }}</title>
+  <meta name="description" content="PD-RAG protects private documents by testing whether several disjoint groups of documents could have produced the same answer. NeurIPS 2026.">
+  <link rel="canonical" href="{{ site.url }}/pdrag/">
+  <meta property="og:title" content="{{ paper.title }}">
+  <meta property="og:description" content="PD-RAG provides answer-level differential privacy for retrieval-augmented generation.">
+  <meta property="og:url" content="{{ site.url }}/pdrag/">
+  <meta property="og:image" content="{{ site.url }}/pdrag/static/images/method.png">
+  <meta name="citation_title" content="{{ paper.title }}">
+  {% for author in paper.authors %}<meta name="citation_author" content="{{ author }}">
+  {% endfor %}<meta name="citation_conference_title" content="{{ paper.booktitle }}">
+  <meta name="citation_publication_date" content="{{ paper.year }}">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro&amp;display=swap">
+  <link rel="stylesheet" href="/pdsgd/static/css/bulma.min.css">
+  <link rel="stylesheet" href="/pdsgd/static/css/index.css">
+  <link rel="stylesheet" href="/assets/css/project.css">
+  <script defer src="/pdsgd/static/js/fontawesome.all.min.js"></script>
+  <script defer src="/assets/js/bibtex.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop has-text-centered">
+        <h1 class="title is-1 publication-title">{{ paper.title }}</h1>
+        <div class="is-size-5 publication-authors">
+          <span class="author-block"><a href="/">{{ paper.authors[0] }}<sup>1</sup></a>,</span>
+          <span class="author-block"><a href="https://www.linkedin.com/in/shan-jin-09984b92/">{{ paper.authors[1] }}<sup>1</sup></a>,</span>
+          <span class="author-block"><a href="https://vbinds.ch/">{{ paper.authors[2] }}<sup>2</sup></a>,</span>
+          <span class="author-block"><a href="https://openreview.net/profile?id=~Yiwei_Cai1">{{ paper.authors[3] }}<sup>1</sup></a></span>
+          <div class="institutions">
+            <span><sup>1</sup> Visa Research</span>
+            <span><sup>2</sup> University of Florida</span>
+          </div>
+          <p class="conference"><a href="{{ paper.links.NeurIPS }}">NeurIPS 2026</a></p>
+        </div>
+        <nav class="publication-links" aria-label="Paper resources">
+          <a href="{{ paper.url }}" class="button is-normal is-rounded is-dark">
+            <span class="icon"><i class="fas fa-file-alt" aria-hidden="true"></i></span><span>Paper</span>
+          </a>
+          <a href="{{ paper.links.Slides }}" class="button is-normal is-rounded is-dark">
+            <span class="icon"><i class="fas fa-chalkboard" aria-hidden="true"></i></span><span>Slides</span>
+          </a>
+          <a href="#BibTeX" class="button is-normal is-rounded is-dark">
+            <span class="icon"><i class="fas fa-quote-left" aria-hidden="true"></i></span><span>BibTeX</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="method container is-max-desktop" aria-label="How PD-RAG works">
+      <figure>
+        <a href="static/images/method.png">
+          <img src="static/images/method.png" width="1744" height="466" alt="PD-RAG partitions retrieved documents, generates an answer from a random group and tests it. A failed test triggers a retry, then a fallback without private documents.">
+        </a>
+        <figcaption><strong>How PD-RAG works.</strong> One randomly chosen group supplies the context for a candidate answer. The model then scores that same answer against every group in a single forward pass per group.</figcaption>
+      </figure>
+      <figure>
+        <a href="static/images/privacy-test.png">
+          <img src="static/images/privacy-test.png" width="1736" height="491" alt="Illustrative privacy test. Three other groups support the leave policy answer, while only the payroll group supports the salary answer.">
+        </a>
+        <figcaption><strong>The privacy test.</strong> Each dot represents a document group. PD-RAG counts how many other groups (blue) give the answer a log probability in the same range as the original group (orange). It adds noise to this count before comparing it with the release threshold.</figcaption>
+      </figure>
+    </section>
+    <section class="section hero is-light">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column is-four-fifths">
+            <h2 class="title is-3 has-text-centered">Abstract</h2>
+            <div class="content">
+              <p>Retrieval-augmented generation can expose private information when an answer depends on a single document. We introduce <strong>PD-RAG</strong>, a method that uses the language model’s own randomness to give each released answer plausible deniability. The method tests whether the model could plausibly have generated the answer from several disjoint groups of documents. We prove that PD-RAG satisfies (ε, δ)-differential privacy with a privacy cost that stays fixed as the answer grows longer.</p>
+              <p>Across three question-answering benchmarks and three language models, PD-RAG improved answer quality over the private baselines on all four metrics. Membership inference attacks achieved an AUC of about 0.51 on ChatDoctor, QASPER, and ASQA, close to the random baseline of 0.50. In our timing comparison, PD-RAG took 12 seconds per query, compared with 198 seconds for DP-KSA and 393 seconds for DPSparseVote.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="hero is-small is-light" id="slides">
+      <div class="hero-body">
+        <div class="container is-max-desktop">
+          <h2 class="title is-3">Slides</h2>
+          <iframe title="PD-RAG presentation at NeurIPS 2026" loading="lazy" width="100%" height="680" src="{{ paper.links.Slides }}#view=FitH"></iframe>
+          <p><a href="{{ paper.links.Slides }}">Open the slides as a PDF</a></p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="BibTeX">
+      <div class="container is-max-desktop content">
+        <h2 class="title is-3">BibTeX</h2>
+        {% include bibtex.html paper=paper %}
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container is-max-desktop content has-text-centered">
+      <p><a href="/">Wenxuan Bao</a> · <a href="/#publications">Publications</a> · <a href="/pdsgd/">PD-SGD</a></p>
+      <p class="is-size-7">Adapted from the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template">Academic Project Page Template</a> and <a href="https://nerfies.github.io/">Nerfies</a>. Licensed under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

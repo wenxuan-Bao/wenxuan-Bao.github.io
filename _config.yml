@@ -93,12 +93,12 @@ visitor_map:
 author:
   name             : "Wenxuan Bao"
   avatar           : "bwx.png"
-  bio              : "Research Scientist @Visa | PhD @UF "
+  bio              : "Staff Research Scientist @ Visa Research"
   location         : "Austin, TX"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=q9NyXmoAAAAJ&hl"
-  email            :
+  email            : "wenbao@visa.com"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
