@@ -1,0 +1,107 @@
+/* Loaded by color-scheme.html only for dark screens, never for print. */
+:root {
+  color-scheme: dark;
+  --surface: #101820;
+  --panel: #192530;
+  --raised: #233441;
+  --line: #344958;
+  --ink: #dde7ed;
+  --heading: #f2f7fa;
+  --muted: #afc2ce;
+  --accent: #7dd5ec;
+  --hover: #b2ecf8;
+}
+
+html, body, .greedy-nav { background: var(--surface); }
+body, .hero.is-light { color: var(--ink); }
+h1, h2, h3, h4, h5, h6, strong, .title, .content h2,
+.hero.is-light .title { color: var(--heading); }
+
+a, .publication-resources a, .publication-resources summary,
+.hero.is-light a:not(.button) { color: var(--accent); }
+a:hover, .publication-resources a:hover, .publication-resources summary:hover,
+.hero.is-light a:not(.button):hover { color: var(--hover); }
+a:focus-visible, summary:focus-visible, button:focus-visible, .greedy-nav button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+::selection { color: var(--heading); background: #245c70; }
+
+/* Navigation and author profile */
+.masthead, .page__content h2, .author__avatar img, .greedy-nav .hidden-links li,
+.archive__subtitle, hr { border-color: var(--line); }
+.greedy-nav a, .archive__subtitle, .page__footer, .page__footer .social-icons i,
+.author__urls .fa, .author__urls .fa-github, .author__urls .fa-linkedin {
+  color: var(--muted);
+}
+.greedy-nav a:hover, .author__urls a:hover, .page__footer a:hover { color: var(--hover); }
+.greedy-nav .visible-links a:before { background: var(--accent); }
+.greedy-nav .hidden-links, .author__urls, .page__footer, .hero.is-light, .footer {
+  background: var(--panel);
+  border-color: var(--line);
+}
+.greedy-nav .hidden-links:before, .author__urls:before { border-bottom-color: var(--line); }
+.greedy-nav .hidden-links:after, .author__urls:after { border-bottom-color: var(--panel); }
+.greedy-nav .hidden-links a:hover, .greedy-nav button {
+  color: var(--heading);
+  background: var(--raised);
+}
+.author__urls-wrapper .btn--inverse {
+  color: var(--ink) !important;
+  border-color: var(--line) !important;
+  background: var(--raised);
+}
+@media (min-width: 1200px) {
+  .author__urls { background: transparent; }
+}
+
+/* Visitor map */
+.sidebar .visitor-map, .sidebar .visitor-map .visitor-map__footer {
+  background: var(--panel);
+  border-color: var(--line);
+}
+.sidebar .visitor-map .visitor-map__canvas {
+  background: linear-gradient(160deg, #14212d, #13202a);
+  border-color: var(--line);
+}
+.sidebar .visitor-map .visitor-map__graticule { stroke: #283b48; }
+.sidebar .visitor-map .visitor-map__countries path { fill: #415b6c; stroke: #192b38; }
+.sidebar .visitor-map .visitor-map__countries .has-visitors { fill: #59abc2; }
+.sidebar .visitor-map .visitor-map__marker-halo,
+.sidebar .visitor-map .visitor-map__marker { fill: #90ecff; stroke: #101820; }
+.sidebar .visitor-map .visitor-map__legend > span { background: var(--accent); }
+.sidebar .visitor-map h2,
+.sidebar .visitor-map .visitor-map__metric--primary .visitor-map__value { color: var(--heading); }
+.sidebar .visitor-map .visitor-map__metric + .visitor-map__metric { border-color: var(--line); }
+.sidebar .visitor-map .visitor-map__icon,
+.sidebar .visitor-map .visitor-map__value { color: var(--accent); }
+.sidebar .visitor-map .visitor-map__label, .sidebar .visitor-map .visitor-map__legend,
+.sidebar .visitor-map .visitor-map__status, .sidebar .visitor-map .visitor-map__footer {
+  color: var(--muted);
+}
+.sidebar .visitor-map .visitor-map__footer:hover { color: var(--hover); background: var(--raised); }
+
+/* Publication resources and both research projects */
+.publication-resources pre, #BibTeX pre, .citation code {
+  color: var(--ink);
+  background: var(--panel);
+}
+.publication-resources button, .copy-bibtex, .publication-links .button.is-dark {
+  color: var(--accent);
+  background: var(--raised);
+  border-color: #476171;
+}
+.publication-resources button:hover, .copy-bibtex:hover, .publication-links .button.is-dark:hover {
+  color: var(--heading);
+  background: #304b5d;
+}
+.publication-authors a { color: var(--accent) !important; }
+.publication-authors a:hover { color: var(--hover) !important; }
+
+/* The original figures have black labels, some on transparent backgrounds. */
+.method img, .center-horizontal img {
+  background: white;
+  border-radius: 6px;
+  padding: .5rem;
+}
+iframe[src*=".pdf"] { color-scheme: light; }
