@@ -1,25 +1,11 @@
-# main links links
 main:
   - title: "Publications"
-    url: /#publications
+    url: /publications/
   - title: "PD-RAG"
     url: /pdrag/
   - title: "PD-SGD"
     url: /pdsgd/
-  # - title: "Talks"
-  #   url: /talks/    
-
-  # - title: "Teaching"
-  #   url: /teaching/    
-    
-  # - title: "Portfolio"
-  #   url: /portfolio/
-        
-  # - title: "Blog Posts"
-  #   url: /year-archive/
-    
-  # - title: "CV"
-  #   url: /cv/
-    
-  # - title: "Guide"
-  #   url: /markdown/
+  - title: "Media"
+    url: /#media-coverage
+  - title: "CV"
+    url: /cv/

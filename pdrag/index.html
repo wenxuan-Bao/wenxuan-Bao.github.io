@@ -1,6 +1,8 @@
 ---
 layout: none
 title: PD-RAG
+description: "PD-RAG protects private documents by testing whether several disjoint groups of documents could have produced the same answer. NeurIPS 2026."
+image: /pdrag/static/images/method.png
 ---
 {% assign paper = site.data.papers | where: "id", "pdrag" | first %}
 <!doctype html>
@@ -8,17 +10,7 @@ title: PD-RAG
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PD-RAG | {{ paper.title }}</title>
-  <meta name="description" content="PD-RAG protects private documents by testing whether several disjoint groups of documents could have produced the same answer. NeurIPS 2026.">
-  <link rel="canonical" href="{{ site.url }}/pdrag/">
-  <meta property="og:title" content="{{ paper.title }}">
-  <meta property="og:description" content="PD-RAG provides answer-level differential privacy for retrieval-augmented generation.">
-  <meta property="og:url" content="{{ site.url }}/pdrag/">
-  <meta property="og:image" content="{{ site.url }}/pdrag/static/images/method.png">
-  <meta name="citation_title" content="{{ paper.title }}">
-  {% for author in paper.authors %}<meta name="citation_author" content="{{ author }}">
-  {% endfor %}<meta name="citation_conference_title" content="{{ paper.booktitle }}">
-  <meta name="citation_publication_date" content="{{ paper.year }}">
+  {% include project-meta.html %}
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro&amp;display=swap">
   <link rel="stylesheet" href="/pdsgd/static/css/bulma.min.css">
   <link rel="stylesheet" href="/pdsgd/static/css/index.css">

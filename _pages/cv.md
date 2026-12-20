@@ -1,59 +1,45 @@
 ---
-layout: archive
-title: "CV"
+title: "Curriculum Vitae"
 permalink: /cv/
+description: "Wenxuan Bao’s research experience at Visa Research, the University of Florida, and NEC Laboratories America, with education, teaching, honors, and a downloadable CV."
 author_profile: true
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+**Wenxuan Bao (包文轩)** · Austin, TX · [{{ site.author.email }}](mailto:{{ site.author.email }})
 
-Education
-======
-* B.S. in GitHub, GitHub University, 2012
-* M.S. in Jekyll, GitHub University, 2014
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
+**[Download CV (PDF, 2 pages)](/files/Wenxuan_Bao_CV.pdf)** · [Publications](/publications/) · [Google Scholar]({{ site.author.googlescholar }})
 
-Work experience
-======
-* Summer 2015: Research Assistant
-  * Github University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+## Research Experience
 
-* Fall 2015: Research Assistant
-  * Github University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+**Staff Research Scientist** · [Visa Research]({{ site.author.visa_profile }}) · Feb 2026 – present<br>
+I develop algorithms to improve the security, privacy, and reliability of AI agents.
 
-Publications
-======
-  <ul>{% for post in site.publications %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+**Research Assistant** · University of Florida · Aug 2020 – Dec 2025<br>
+I studied how differential privacy and plausible deniability can protect training data in deep learning.
+
+**Research Intern** · Visa Research · May – Aug 2024<br>
+I evaluated membership inference attacks and developed defenses for AI models.
+
+**Research Intern** · NEC Laboratories America · May – Jul 2022<br>
+I worked on differentially private federated learning with secure multiparty computation.
+
+## Education
+
+- **Ph.D. in Computer Science** · University of Florida · Dec 2025<br>
+  Advised by [Vincent Bindschaedler](https://vbinds.ch/) at [FICS](https://fics.institute.ufl.edu/).
+- **M.S. in Electrical and Computer Engineering** · University of Florida · May 2021
+- **B.Eng. in Electrical Engineering** · Chongqing University of Technology · Jun 2019
+
+## Teaching and Service
+
+- Teaching assistant for Machine Learning Engineering (CAI 4104), 2025
+- Guest lecturer on AI and LLM security for Computer and Network Security (CNT 5410), 2024
+- Reviewer for NeurIPS, ICLR, ICML, and AISTATS
+
+## Honors and Awards
+
+- NeurIPS Top Reviewer, 2025
+- University of Florida CISE Graduate Fellowship, 2023
+- Third Prize, China National Mathematics Competition for College Students, 2016

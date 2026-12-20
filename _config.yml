@@ -10,14 +10,14 @@ locale                   : "en-US"
 title                    : "Wenxuan Bao"
 title_separator          : "-"
 name                     : &name "Wenxuan Bao"
-description              : &description "personal description"
+description              : "Wenxuan Bao (包文轩), Staff Research Scientist at Visa Research. Research in AI agent security, differential privacy, privacy-preserving LLMs, and retrieval-augmented generation."
 url                      : https://wenxuan-bao.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "wenxuan-Bao/wenxuan-Bao.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
-future                   : true
+future                   : false
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false #change to true to add link to talkmap on talks page
 comments:
@@ -63,17 +63,11 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 :  # Open Graph/Twitter default site image
-# For specifying social profiles
-# - https://developers.google.com/structured-data/customize/social-profiles
-social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
 
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               : false
   google:
     tracking_id          :
 
@@ -92,12 +86,15 @@ visitor_map:
 # Site Author
 author:
   name             : "Wenxuan Bao"
+  alternate_name   : "包文轩"
+  job_title        : "Staff Research Scientist"
+  visa_profile     : "https://usa.visa.com/about-visa/visa-research/wenxuan-bao.html"
   avatar           : "bwx.png"
   bio              : "Staff Research Scientist @ Visa Research"
   location         : "Austin, TX"
   employer         :
   pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=q9NyXmoAAAAJ&hl"
+  googlescholar    : "https://scholar.google.com/citations?user=q9NyXmoAAAAJ"
   email            : "wenbao@visa.com"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
@@ -113,8 +110,8 @@ author:
   instagram        :
   impactstory      :
   lastfm           :
-  linkedin         : "wenxuan-bao-a5053022b"
-  orcid            : 
+  linkedin         : "wenxuan-bao"
+  orcid            : "https://orcid.org/0009-0008-0736-8672"
   pinterest        :
   soundcloud       :
   stackoverflow    :
@@ -132,8 +129,52 @@ author:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
+  # Keep the AcademicPages examples in source only.
+  - _posts/*-blog-post-*.md
+  - _posts/2199-01-01-future-post.md
+  - _portfolio
+  - _publications
+  - _talks
+  - _teaching
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/teaching.html
+  - _pages/terms.md
+  - _pages/year-archive.html
+  - files/paper[1-3].pdf
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - CONTRIBUTING.md
+  - pdsgd/README.md
+  - pdsgd/static/pdfs/sample.pdf
+  - pdsgd/static/images/carousel*.jpg
+  - pdsgd/static/videos/banner_video.mp4
+  - pdsgd/static/videos/carousel*.mp4
+  - images/bio-photo*.jpg
+  - images/500x300.png
+  - images/3953273590_704e3899d5_m.jpg
+  - images/editing-talk.png
+  - images/foo-bar-identity*.jpg
+  - images/image-alignment-*.jpg
+  - images/paragraph-*.png
+  - images/manifest.json
+  - images/browserconfig.xml
+  - images/mstile-*.png
+  - images/safari-pinned-tab.svg
+  - images/site-logo.png
+  # Keep personal ID photos out of the public site.
+  - images/*签证照片.jpg
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -202,6 +243,15 @@ collections:
 
 # Defaults
 defaults:
+  # Legacy copies of DP-Mix slides and poster are linked from the DP-Mix site.
+  - scope:
+      path: pdsgd/static/pdfs/slides.pdf
+    values:
+      sitemap: false
+  - scope:
+      path: pdsgd/static/pdfs/poster.pdf
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""

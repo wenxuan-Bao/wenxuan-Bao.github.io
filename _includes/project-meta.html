@@ -1,0 +1,20 @@
+{% assign project_url = paper.links.Project | absolute_url %}
+{% assign project_image = page.image | absolute_url %}
+<title>{{ page.title }} | {{ paper.title | escape }}</title>
+<meta name="description" content="{{ page.description | escape }}">
+<link rel="canonical" href="{{ project_url }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ paper.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ project_url }}">
+<meta property="og:image" content="{{ project_image }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ paper.title | escape }}">
+<meta name="twitter:description" content="{{ page.description | escape }}">
+<meta name="twitter:image" content="{{ project_image }}">
+<meta name="citation_title" content="{{ paper.title | escape }}">
+{% for author in paper.authors %}<meta name="citation_author" content="{{ author | escape }}">
+{% endfor %}<meta name="citation_conference_title" content="{{ paper.booktitle | escape }}">
+<meta name="citation_publication_date" content="{{ paper.year }}">
+{% if paper.doi %}<meta name="citation_doi" content="{{ paper.doi }}">{% endif %}
+{% if paper.links.PDF %}<meta name="citation_pdf_url" content="{{ paper.links.PDF | absolute_url }}">{% endif %}

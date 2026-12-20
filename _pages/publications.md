@@ -1,16 +1,10 @@
 ---
-layout: archive
 title: "Publications"
 permalink: /publications/
+description: "Wenxuan Bao’s papers on AI security, privacy-preserving machine learning, and differential privacy, with project pages, slides, code, and BibTeX."
 author_profile: true
 ---
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+[Google Scholar]({{ site.author.googlescholar }}) · [ORCID]({{ site.author.orcid }})
 
-{% include base_path %}
-
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+{% include publication-list.html %}

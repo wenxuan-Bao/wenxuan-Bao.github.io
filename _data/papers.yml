@@ -13,6 +13,20 @@
     NeurIPS: https://neurips.cc/virtual/2026/poster/150803
     Discussion: https://openreview.net/forum?id=fHPuHnOJfR#discussion
 
+- id: stalkerware
+  key: jadhav2026uncovering
+  title: 'Uncovering the Deceptive Tactics of Stalkerware: A Large Scale Measurement Study'
+  authors: [Malvika Jadhav, Wenxuan Bao, Vincent Bindschaedler]
+  venue: ACM ASIACCS
+  year: 2026
+  booktitle: Proceedings of the ACM Asia Conference on Computer and Communications Security
+  pages: 218--233
+  doi: 10.1145/3779208.3806084
+  url: https://doi.org/10.1145/3779208.3806084
+  links:
+    PDF: https://dl.acm.org/doi/pdf/10.1145/3779208.3806084
+    DBLP: https://dblp.org/rec/conf/asiaccs/JadhavBB26
+
 - id: pdsgd
   key: bao2025deep
   title: Deep Learning with Plausible Deniability
