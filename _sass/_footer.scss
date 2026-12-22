@@ -23,6 +23,12 @@
   background-color: $lighter-gray;
   border-top: 1px solid $light-gray;
 
+  @media screen and (max-width: ($large - 1px)) {
+    position: static;
+    float: none;
+    margin-top: 2rem;
+  }
+
   footer {
     @include clearfix;
     margin-left: auto;

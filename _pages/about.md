@@ -24,10 +24,10 @@ Research Interests
 
 News
 ------
-- [2026.09] Our work "Privacy-Preserving Retrieval-Augmented Generation with Plausible Deniability" is accepted in *NeurIPS 2026*!
+- [2026.09] Our paper [Privacy-Preserving Retrieval-Augmented Generation with Plausible Deniability](/pdrag/) was accepted at *NeurIPS 2026*!
 - [2026.02] I joined Visa Research as a Staff Research Scientist!
 - [2025.10] I have been named as Top Reviewer for *NeurIPS 2025*!
-- [2025.09] Our work "Deep Learning with Plausible Deniability" is accepted in *NeurIPS 2025*!
+- [2025.09] Our paper [Deep Learning with Plausible Deniability](/pdsgd/) was accepted at *NeurIPS 2025*!
 - [2025.09] Our work "Enabling Plausible Deniability in Flash-based Storage through Data Permutation" is accepted in *ACSAC 2025*!
 
 <h2 id="media-coverage">Media Coverage</h2>

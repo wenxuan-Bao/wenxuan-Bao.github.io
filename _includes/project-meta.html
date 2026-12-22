@@ -16,5 +16,6 @@
 {% for author in paper.authors %}<meta name="citation_author" content="{{ author | escape }}">
 {% endfor %}<meta name="citation_conference_title" content="{{ paper.booktitle | escape }}">
 <meta name="citation_publication_date" content="{{ paper.year }}">
+{% if paper.volume %}<meta name="citation_volume" content="{{ paper.volume }}">{% endif %}
 {% if paper.doi %}<meta name="citation_doi" content="{{ paper.doi }}">{% endif %}
 {% if paper.links.PDF %}<meta name="citation_pdf_url" content="{{ paper.links.PDF | absolute_url }}">{% endif %}

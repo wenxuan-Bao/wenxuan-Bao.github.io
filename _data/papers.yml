@@ -1,5 +1,6 @@
 # Listed newest first. The homepage and project pages share these citation fields.
 - id: pdrag
+  project_name: PD-RAG
   key: bao2026privacy
   title: Privacy-Preserving Retrieval-Augmented Generation with Plausible Deniability
   authors: [Wenxuan Bao, Shan Jin, Vincent Bindschaedler, Yiwei Cai]
@@ -9,6 +10,7 @@
   url: https://openreview.net/forum?id=fHPuHnOJfR
   links:
     Project: /pdrag/
+    PDF: /pdrag/paper.pdf
     Slides: /pdrag/static/pdfs/presentation.pdf
     NeurIPS: https://neurips.cc/virtual/2026/poster/150803
     Discussion: https://openreview.net/forum?id=fHPuHnOJfR#discussion
@@ -28,6 +30,7 @@
     DBLP: https://dblp.org/rec/conf/asiaccs/JadhavBB26
 
 - id: pdsgd
+  project_name: PD-SGD
   key: bao2025deep
   title: Deep Learning with Plausible Deniability
   authors: [Wenxuan Bao, Shan Jin, Hadi Abdullah, Anderson C. A. Nascimento, Vincent Bindschaedler, Yiwei Cai]
@@ -39,7 +42,8 @@
   url: https://openreview.net/forum?id=tVpneDH5ov
   links:
     Project: /pdsgd/
-    PDF: https://proceedings.neurips.cc/paper_files/paper/2025/file/ee1a1ecc92f35702b5c29dad3dc909ea-Paper-Conference.pdf
+    PDF: /pdsgd/paper.pdf
+    NeurIPS: https://neurips.cc/virtual/2025/loc/san-diego/poster/115587
     Proceedings: https://proceedings.neurips.cc/paper_files/paper/2025/hash/ee1a1ecc92f35702b5c29dad3dc909ea-Abstract-Conference.html
     Slides: /pdsgd/static/pdfs/presentation.pdf
 

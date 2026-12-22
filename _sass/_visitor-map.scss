@@ -178,6 +178,62 @@
   }
 }
 
+// Keep one map and one tracking script. On narrow screens the article
+// comes between the profile and the map, without moving the desktop sidebar.
+@media screen and (max-width: ($large - 1px)) {
+  #main:has(> .sidebar--with-visitors) {
+    display: flex;
+    flex-direction: column;
+    margin-top: 1.25em;
+
+    > .sidebar--with-visitors {
+      display: contents;
+    }
+
+    .visitor-map {
+      order: 1;
+      align-self: center;
+      margin: 1.5rem auto 0;
+      max-width: 360px;
+    }
+
+    .author-profile {
+      display: grid;
+      grid-template-columns: 3.25rem minmax(0, 1fr) auto;
+      align-items: center;
+      gap: .75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .author__avatar {
+      display: block;
+      width: 100%;
+    }
+
+    .author__avatar img {
+      aspect-ratio: 1;
+      object-fit: cover;
+    }
+
+    .author__content { padding: 0; }
+    .author__name { font-size: 1.125rem; margin-bottom: .25rem; }
+    .author__bio { font-size: .875rem; line-height: 1.35; }
+    .author__urls-wrapper button { min-height: 44px; }
+    .author__urls a { padding-block: .45rem; }
+    // Keep a semantic homepage heading without repeating the name in the profile.
+    .page:has(#about-me) .page__title {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+
+    .page__content > h2:first-child { margin-top: 1rem; }
+    .page__content > #about-me { margin-top: 0; }
+  }
+}
+
 // Narrow desktop sidebars give the main number its own full-width row.
 @container visitor-card (max-width: 180px) {
   .sidebar .visitor-map {

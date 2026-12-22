@@ -51,3 +51,13 @@
     font-weight: 700;
   }
 }
+
+@media screen and (max-width: $small) {
+  .masthead__inner-wrap { padding-block: .5rem; }
+  .masthead__menu-item--lg { padding-right: .25rem; }
+  .masthead .greedy-nav a {
+    margin-inline: .5rem;
+    min-height: 44px;
+    padding-block: .625rem;
+  }
+}

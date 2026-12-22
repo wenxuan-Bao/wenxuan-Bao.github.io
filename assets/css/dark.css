@@ -51,7 +51,7 @@ a:focus-visible, summary:focus-visible, button:focus-visible, .greedy-nav button
   border-color: var(--line) !important;
   background: var(--raised);
 }
-@media (min-width: 1200px) {
+@media (min-width: 57.8125em) {
   .author__urls { background: transparent; }
 }
 
