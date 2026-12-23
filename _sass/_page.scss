@@ -43,25 +43,6 @@
   }
 }
 
-.profile-links {
-  display: flex;
-  flex-wrap: wrap;
-  column-gap: 1.25rem;
-  align-items: center;
-
-  a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    text-underline-offset: .15em;
-  }
-
-  @media screen and (max-width: 30em) {
-    column-gap: 1rem;
-    a:first-child { flex-basis: 100%; }
-  }
-}
-
 .page__lead {
   font-family: $global-font-family;
   font-size: $type-size-4;
